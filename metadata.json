@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Sekolah Terpadu - SMA Nusantara Unggul",
+  "description": "Aplikasi manajemen sekolah terpadu modern dengan Landing Page publik dan 3 Dashboard terintegrasi untuk Kepala Sekolah, Guru, dan Orang Tua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
